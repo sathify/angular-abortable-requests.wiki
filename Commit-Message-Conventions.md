@@ -26,8 +26,6 @@ fix(WelcomeFlow): persist manual date selection
 ```
 ```
 style(AdCopy): add more spacing
-***
-
 ```
 ```
 refactor(Pencil): use graphite instead of lead
